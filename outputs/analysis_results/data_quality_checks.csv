@@ -1,0 +1,6 @@
+metric,value
+transactions_total,18596.0
+missing_card_match_pct,0.0
+missing_amount_rate_pct,0.0
+missing_cost_map_pct,0.0
+success_txn_pct,0.9350397935039794

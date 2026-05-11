@@ -1,0 +1,37 @@
+transaction_cost_type,cost_line,fixed_or_variable,cost_region,cost_in_gbp,variable_fee
+POS/ECOM,Scheme fees (auth and clearing),FIXED,DOMESTIC,0.00939496163757239,
+POS/ECOM,Issuer fees (WC),FIXED,DOMESTIC,0.02,
+POS/ECOM,Processing fees (Carta),FIXED,DOMESTIC,0.03,
+POS/ECOM,Scheme % fees (Issuing+Investment),VARIABLE,DOMESTIC,,0.0
+POS/ECOM,Scheme FX,VARIABLE,DOMESTIC,,0.0
+POS/ECOM,Interchange,VARIABLE,DOMESTIC,,-0.002
+ATM,Scheme fees (auth and clearing),FIXED,DOMESTIC,0.00939496163757239,
+ATM,Issuer fees (WC),FIXED,DOMESTIC,0.02,
+ATM,Processing fees (Carta),FIXED,DOMESTIC,0.03,
+ATM,Scheme % fees (Issuing+Investment),VARIABLE,DOMESTIC,,0.0
+ATM,Scheme FX,VARIABLE,DOMESTIC,,0.0
+ATM,Interchange,VARIABLE,DOMESTIC,,0.0013
+POS/ECOM,Scheme fees (auth and clearing),FIXED,INTRA,0.00939496163757239,
+POS/ECOM,Issuer fees (WC),FIXED,INTRA,0.02,
+POS/ECOM,Processing fees (Carta),FIXED,INTRA,0.03,
+POS/ECOM,Scheme % fees (Issuing+Investment),VARIABLE,INTRA,,0.00075
+POS/ECOM,Scheme FX,VARIABLE,INTRA,,0.0
+POS/ECOM,Interchange,VARIABLE,INTRA,,-0.002
+ATM,Scheme fees (auth and clearing),FIXED,INTRA,0.00939496163757239,
+ATM,Issuer fees (WC),FIXED,INTRA,0.02,
+ATM,Processing fees (Carta),FIXED,INTRA,0.03,
+ATM,Scheme % fees (Issuing+Investment),VARIABLE,INTRA,,0.00075
+ATM,Scheme FX,VARIABLE,INTRA,,0.0
+ATM,Interchange,VARIABLE,INTRA,,0.0013
+POS/ECOM,Scheme fees (auth and clearing),FIXED,INTER,0.01,
+POS/ECOM,Issuer fees (WC),FIXED,INTER,0.02,
+POS/ECOM,Processing fees (Carta),FIXED,INTER,0.03,
+POS/ECOM,Scheme % fees (Issuing+Investment),VARIABLE,INTER,,0.0077
+POS/ECOM,Scheme FX,VARIABLE,INTER,,0.004
+POS/ECOM,Interchange,VARIABLE,INTER,,-0.012
+ATM,Scheme fees (auth and clearing),FIXED,INTER,0.01,
+ATM,Issuer fees (WC),FIXED,INTER,0.02,
+ATM,Processing fees (Carta),FIXED,INTER,0.03,
+ATM,Scheme % fees (Issuing+Investment),VARIABLE,INTER,,0.0077
+ATM,Scheme FX,VARIABLE,INTER,,0.004
+ATM,Interchange,VARIABLE,INTER,,0.002
